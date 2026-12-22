@@ -1,6 +1,6 @@
 # ADR-0002: Polyrepo with a dedicated GitOps repository
 
-- Status: accepted
+- Status: accepted, amended by ADR-0006
 - Date: 2026-11-26
 
 ## Context
